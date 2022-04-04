@@ -14,3 +14,8 @@ Can only be used by the engine
 To be used by the application
 
 ### Commands
+* SU_TRACE
+* SU_INFO
+* SU_WARN
+* SU_ERROR
+* SU_FATAL
